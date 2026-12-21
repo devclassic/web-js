@@ -2,8 +2,8 @@
   "name": "ui",
   "type": "module",
   "scripts": {
-    "build": "nuxt build",
     "dev": "nuxt dev",
+    "build": "tsx scripts/build.js",
     "g": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"

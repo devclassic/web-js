@@ -1,0 +1,5 @@
+node --env-file=.env server/index.mjs
+
+bun --env-file=.env server/index.mjs
+
+deno -A --env-file=.env server/index.mjs
