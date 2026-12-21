@@ -2,13 +2,13 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  ssr: true,
+  ssr: false,
   devServer: {
     port: 5000,
   },
   runtimeConfig: {
     public: {
-      baseApi: 'http://127.0.0.1:2222',
+      baseApi: 'http://localhost:2222',
     },
   },
 })

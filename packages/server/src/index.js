@@ -17,7 +17,7 @@ app.addHook('onClose', async () => {
 })
 
 const host = process.env.HOST ?? '0.0.0.0'
-const port = process.env.PORT ?? 3000
+const port = process.env.PORT ?? 2222
 
 app.listen({ host, port }, (err, addr) => {
   if (err) {
